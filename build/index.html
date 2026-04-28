@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Obsidian Table | Culinary Artistry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#bcb8b2",
+                      "surface-container-highest": "#353534",
+                      "on-tertiary-fixed-variant": "#304671",
+                      "surface-dim": "#131313",
+                      "on-secondary-fixed": "#1d1b18",
+                      "surface-bright": "#393939",
+                      "on-secondary-fixed-variant": "#494642",
+                      "secondary-fixed": "#e7e2dc",
+                      "primary-container": "#c5a059",
+                      "on-tertiary-container": "#233a65",
+                      "on-primary-container": "#4e3700",
+                      "on-tertiary": "#173059",
+                      "inverse-primary": "#775a19",
+                      "error-container": "#93000a",
+                      "surface-container-high": "#2a2a2a",
+                      "on-primary": "#412d00",
+                      "tertiary-fixed-dim": "#b0c6f9",
+                      "on-primary-fixed-variant": "#5d4201",
+                      "on-surface": "#e5e2e1",
+                      "on-primary-fixed": "#261900",
+                      "on-error": "#690005",
+                      "surface-container-low": "#1c1b1b",
+                      "secondary-container": "#4b4945",
+                      "on-surface-variant": "#d1c5b4",
+                      "tertiary-fixed": "#d8e2ff",
+                      "surface-container-lowest": "#0e0e0e",
+                      "error": "#ffb4ab",
+                      "outline": "#9a8f80",
+                      "inverse-on-surface": "#313030",
+                      "primary-fixed-dim": "#e9c176",
+                      "surface-container": "#201f1f",
+                      "background": "#131313",
+                      "on-background": "#e5e2e1",
+                      "surface-variant": "#353534",
+                      "outline-variant": "#4e4639",
+                      "on-error-container": "#ffdad6",
+                      "primary": "#e9c176",
+                      "on-tertiary-fixed": "#001a41",
+                      "secondary": "#cac6c0",
+                      "primary-fixed": "#ffdea5",
+                      "tertiary-container": "#8fa5d6",
+                      "inverse-surface": "#e5e2e1",
+                      "secondary-fixed-dim": "#cac6c0",
+                      "surface-tint": "#e9c176",
+                      "on-secondary": "#32302c",
+                      "tertiary": "#b0c6f9",
+                      "surface": "#131313"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+        .font-manrope { font-family: 'Manrope', sans-serif; }
+        
+        /* Texture Overlay */
+        .texture-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+        }
+
+        .primary-gradient {
+            background: linear-gradient(45deg, #e9c176, #c5a059);
+        }
+
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background selection:bg-primary-container selection:text-on-primary-container">
+<div class="texture-overlay"></div>
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-md shadow-2xl shadow-black/60">
+<nav class="flex justify-between items-center px-12 py-8 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-noto-serif font-bold text-[#e9c176] tracking-tight">The Obsidian Table</div>
+<div class="hidden md:flex gap-10 font-noto-serif tracking-widest uppercase text-xs">
+  <a class="text-[#e9c176] border-b-2 border-[#e9c176]/40 pb-1 hover:text-[#e9c176] hover:scale-105 transition-all duration-300" href="./index.html">Home</a>
+  
+  <a class="text-[#cac6c0] transition-colors duration-300 hover:text-[#e9c176] hover:scale-105" href="./mune.html">Menu</a>
+  
+  <a class="text-[#cac6c0] transition-colors duration-300 hover:text-[#e9c176] hover:scale-105" href="./contact.html">Contact</a>
+  
+  <a class="text-[#cac6c0] transition-colors duration-300 hover:text-[#e9c176] hover:scale-105" href="#">Reservations</a>
+</div>
+<button class="primary-gradient text-on-primary px-8 py-3 rounded-lg font-label font-bold text-xs tracking-widest uppercase scale-102 transition-transform duration-300 hover:scale-105 shadow-lg shadow-primary/10">
+                Reserve
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Restaurant Interior" class="w-full h-full object-cover brightness-[0.4] scale-105" data-alt="luxury fine dining restaurant interior with deep shadows, obsidian surfaces, warm candlelight, and minimalist architectural details in low light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADGpyO_asYXD9pJbeYkENh_VXy_-psDpzrFUEOzsrO9e82Rf7o9Pd2v5FaCc-vjxf9HrEQimqVUo_yAubNm2eKsgNljnDPl_XuPW38iwIwOChB5hF4OS5UEV2HG_bQ5UT9TBW9aVbZ2pq15t4BoW2kwAGv9xaSrZXViPNMU5kNA8qxI9En0NQwa8qqxJYyCH7gsrWe_nM5wgdA03o6SGerugDTh1dBU0woFooPlsbfIUwZLJhMOKXHoZXAmUc6WdaMm6_Ydx7wKein"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-6">
+<span class="font-label text-primary tracking-[0.4em] uppercase text-xs mb-6 block opacity-80">A Symphony of Flavors</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-on-surface leading-tight tracking-tight mb-10">
+                    Culinary Artistry in the <br/> <span class="italic text-primary/90">Heart of the City</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="primary-gradient text-on-primary px-10 py-4 rounded-lg font-label font-extrabold text-sm tracking-widest uppercase transition-all duration-300 hover:scale-105 shadow-2xl">
+                        View Menu
+                    </button>
+<button class="px-10 py-4 rounded-lg font-label font-extrabold text-sm tracking-widest uppercase border border-primary/20 text-primary transition-all duration-300 hover:bg-primary/5">
+                        Our Story
+                    </button>
+</div>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40">
+<span class="text-[10px] tracking-[0.3em] uppercase">Scroll</span>
+<div class="w-[1px] h-12 bg-primary/40"></div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="bg-surface-container-low py-32 px-12">
+<div class="max-w-screen-2xl mx-auto flex flex-col lg:flex-row items-center gap-24">
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute -top-12 -left-12 w-48 h-48 bg-primary/5 blur-3xl rounded-full"></div>
+<img alt="Chef plating" class="w-full aspect-[4/5] object-cover rounded-lg shadow-2xl relative z-10" data-alt="close-up of a professional chef's hands delicately plating a gourmet dish with precision tweezers in a moody high-end kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAak25AyT13ADVOGKyQX39Rngy7Oa_MQrg8GCwlbBf43d0TkdCpoBRICsXV53TmLxWgxRZUssIUVfA3FQbFywJoeyT6VAYJMtJOPTcaoSYhKR8Z3Rpokc1spv1Um2tqgmOuFzA8kxoudrrVOdzvoqT3CZh4m-OGzdN5juGcsiofdBB3VypW4rtV0Rf1EITWyfU_6ZkpqX85nNnoGIJLojsauwE1FnB-pwcna8-nrmc_sz7smrVzSSn1yGUJkG3BejRHvuyJlA8IWgf"/>
+<div class="absolute -bottom-8 -right-8 w-64 h-64 border border-outline-variant/15 -z-0"></div>
+</div>
+<div class="w-full lg:w-1/2 space-y-10">
+<div class="space-y-4">
+<h2 class="font-headline text-primary text-sm tracking-[0.3em] uppercase">The Philosophy</h2>
+<h3 class="font-headline text-5xl md:text-6xl text-on-surface leading-none">Crafted Upon The <span class="block italic mt-2">Obsidian Bed.</span></h3>
+</div>
+<p class="font-body text-secondary text-lg leading-relaxed max-w-xl">
+                        At The Obsidian Table, we believe dining is an elemental dialogue. Our kitchen draws inspiration from the raw power of volcanic stone—minimalist, enduring, and transformational. We source only the rarest ingredients to create a narrative that unfolds across every course.
+                    </p>
+<div class="grid grid-cols-2 gap-12 pt-6">
+<div>
+<div class="font-headline text-3xl text-primary mb-2 italic">12</div>
+<div class="font-label text-xs tracking-widest uppercase text-on-surface-variant">Signature Courses</div>
+</div>
+<div>
+<div class="font-headline text-3xl text-primary mb-2 italic">3 Michelin</div>
+<div class="font-label text-xs tracking-widest uppercase text-on-surface-variant">Star Experience</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Dishes Teaser -->
+<section class="py-32 px-12 bg-background">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-end mb-20">
+<div class="space-y-4">
+<h2 class="font-headline text-primary text-sm tracking-[0.3em] uppercase">The Collection</h2>
+<h3 class="font-headline text-5xl text-on-surface">Signature Creations</h3>
+</div>
+<a class="font-label text-xs tracking-widest uppercase text-secondary border-b border-secondary/20 pb-2 hover:text-primary hover:border-primary transition-colors" href="#">See the full menu</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Bento Grid Layout -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative aspect-[16/9] overflow-hidden rounded-lg">
+<img alt="Main dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 brightness-75" data-alt="top-down artistic view of a perfectly seared ribeye steak on a black ceramic plate with reduction sauce and microgreens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2T25yLrJZYaGaaqLsHcbmxE_WgFmsjOQkARLT8wboC-iVJz75x36hQ0p48hvqw_lEw6DZxhlXFWDyAE0yreBty5WzZWf4AIyVuBqyOLkUWU5LXu5tdbJenEJbq_BVXARybZMivi0RNfMeQfAtEogrQeOayU3VZuTpnHJzw-zPCOKYQv2gQReYv8-9gIscLq4vcuE9nxg58g2mkLaQ23VDB8Q0ZYP1Br2Gn61m3GSti-fem_13KB2n_Y9oFHKR9GxdaLjqyebsvpQg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10 space-y-2">
+<span class="font-label text-primary-fixed-dim text-xs tracking-widest uppercase">Winter Seasonal</span>
+<h4 class="font-headline text-3xl text-on-surface">Vesta's Hearth Smoked Wagyu</h4>
+<p class="font-body text-secondary/80 max-w-md text-sm">48-hour slow-aged A5 Wagyu, infused with cherry wood smoke and served with fermented truffle root.</p>
+<span class="block font-headline text-primary text-xl mt-4">$185</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer space-y-8">
+<div class="relative aspect-square overflow-hidden rounded-lg">
+<img alt="Dessert" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 brightness-75" data-alt="avant-garde dark chocolate dessert resembling a volcanic rock with gold leaf accents on a matte black plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnpmGUASY7Ho6GtGC7V4SgKkqLphWswGnackSvCFEgVcLR6Ge2kC3H9ip6m55kI0m13F5S0zIzJuOxIOPl2hyE715vmnmhOLDbkllsQ6Hud35GCvS-QqGyr15x8AZr2W8-4LnZwoxG7NWONRKR3DnexE2HYKv86X79jXYJzL0Ks28FfiiDAsxXUsRvJ_UNKbMmjhU6xdhEoo1keVw0ddR6VO9vmkHIBBdJ7E1c0Zn0coW2PstQoz1q4N6fE_gz3-uEuHpqX1JMqgh-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="font-headline text-2xl text-on-surface">The Obsidian Orb</h4>
+<span class="block font-headline text-primary text-lg">$32</span>
+</div>
+</div>
+<div class="bg-surface-container-high p-10 rounded-lg flex flex-col justify-center h-[calc(100%-1rem-100%)] min-h-[200px]">
+<span class="material-symbols-outlined text-primary mb-4" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<h4 class="font-headline text-2xl mb-4">Chef's Table</h4>
+<p class="font-body text-sm text-secondary leading-relaxed">An intimate 12-course journey curated daily by Executive Chef Julian Thorne.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 relative">
+<div class="absolute inset-0 z-0">
+<img alt="Bar" class="w-full h-full object-cover brightness-[0.2]" data-alt="moody close-up of a crystal glass being filled with a dark cocktail under a single spotlight in an elegant dark bar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTE6KpYq7osjSaJxg0Xtos41q4L00bn8J26T8P5hZVWvmkJh5E1u_WqrM6fL0sSmso6xZvzkXhs7DBVp2fFP91VIHTpYyI2B62H_Aaq3fdQ1ZkJ3S-PCRrGkJ-9T-Q4YrYYfrIBapwIlE-inOKeU656XDyz9aQmwewwJdzKd99sVPBJL6QMNR5SMYl2qfMV_lFOWw2Jkl_zqjVY5Cf7yv_AmkeINIQCo89iYdVaZAZoIRCu3O4JSq6Ix97G9VtQ1r_GRXMjb2nf1Ki"/>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+<h2 class="font-headline text-4xl md:text-5xl lg:text-6xl text-on-surface mb-12">An evening beyond the ordinary <br/> awaits your presence.</h2>
+<button class="primary-gradient text-on-primary px-12 py-5 rounded-lg font-label font-extrabold text-sm tracking-[0.2em] uppercase transition-all duration-300 hover:scale-105 shadow-2xl">
+                    Secure Your Table
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full mt-auto border-t border-[#4e4639]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-screen-2xl mx-auto text-center md:text-left gap-8">
+<div class="space-y-6">
+<div class="text-xl font-noto-serif text-[#e9c176]">The Obsidian Table</div>
+<div class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#cac6c0]/60">
+                    © 2024 THE OBSIDIAN TABLE. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<div class="flex gap-8">
+<a class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#cac6c0]/60 hover:text-[#e9c176] transition-opacity duration-500 opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#cac6c0]/60 hover:text-[#e9c176] transition-opacity duration-500 opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#cac6c0]/60 hover:text-[#e9c176] transition-opacity duration-500 opacity-80 hover:opacity-100" href="#">Press Kit</a>
+<a class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#cac6c0]/60 hover:text-[#e9c176] transition-opacity duration-500 opacity-80 hover:opacity-100" href="#">Careers</a>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer hover:scale-110 transition-transform">public</span>
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer hover:scale-110 transition-transform">share</span>
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer hover:scale-110 transition-transform">mail</span>
+</div>
+</div>
+</footer>
+</body></html>
